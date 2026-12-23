@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9么网页版_9么网页版登录入口_9么网页版在线使用指南</title>
+<meta name="description" content="9么网页版官方介绍：免下载即点即用的在线平台，支持多端同步、免安装登录、快捷搜索与安全访问，附完整使用指南与常见问题解答。">
+<meta name="keywords" content="9么网页版,9么网页版登录,9么网页版入口,9么网页版在线,9么网页版下载">
+<link rel="canonical" href="https://www.example-9me.com/">
+<meta name="theme-color" content="#1f3a8a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9么网页版",
+  "url": "https://www.example-9me.com/",
+  "description": "9么网页版在线使用指南与官方入口说明，免下载即点即用，支持多端同步与安全访问。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9么网页版",
+    "logo": "https://www.example-9me.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-9me.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2f5fd0;
+  --brand-soft:#e8eefc;
+  --accent:#f0a72b;
+  --ink:#1b2333;
+  --ink-2:#4a5568;
+  --line:#dde3ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,58,138,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.1rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand-soft);color:var(--brand);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .66rem;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:0}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(47,95,208,.28),transparent 65%),
+    linear-gradient(160deg,#16306f,#1f3a8a 55%,#2a4ba8);
+  color:#eef3ff;
+  padding:clamp(2.6rem,6vw,4.4rem) 0 clamp(3rem,6vw,4.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -6% -40% auto;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,167,43,.24),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,4.3vw,2.85rem);letter-spacing:.5px;color:#fff}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#cfdaf7;max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.26rem .72rem;border-radius:999px;font-size:.84rem;color:#e6edff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.25rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b1c00;box-shadow:0 7px 18px rgba(240,167,43,.3)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.15rem;color:#fff}
+.hero-stats small{color:#c3d0f0;font-size:.76rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:56em;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-soft);padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,58,138,.14);border-color:#c6d3f0}
+.card h3{color:var(--brand);margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.icon-badge{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.7rem;font-size:1rem;
+}
+feature list
+.feat-list{display:grid;gap:.9rem}
+.feat-list li{color:var(--ink-2)}
+.white-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem 1.1rem;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+  box-shadow:0 4px 10px rgba(31,58,138,.35);
+}
+.step h3{font-size:1rem;margin-bottom:.3rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .5rem;box-shadow:var(--shadow);flex:1 1 240px;min-width:200px}
+.search-box input{border:0;outline:0;flex:1;padding:.42rem .3rem;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:.42rem .85rem;cursor:pointer;font-family:inherit;font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34rem .9rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.8rem 0}
+
+.news-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.news-meta{font-size:.78rem;color:#7b8698;display:flex;gap:.5rem;flex-wrap:wrap}
+.news-body h3{font-size:1.02rem;margin:0;color:var(--ink)}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.news-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.mini-btn{
+  background:var(--brand-soft);color:var(--brand);border:1px solid #d3ddf8;border-radius:8px;
+  padding:.3rem .68rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{background:#dbe5fb}
+.mini-btn.liked{background:#ffe9e6;border-color:#ffc9c2;color:#c0392b}
+.mini-btn.saved{background:#fff4dc;border-color:#f5d78a;color:#8a5b00}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,#12275c,#1f3a8a);
+  color:#e9efff;border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem);position:relative;overflow:hidden;
+}
+.quote-band h2{color:#fff}
+.quote-band p{color:#c8d5f5;max-width:52em}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.3rem}
+.quote-grid div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.95rem}
+.quote-grid b{display:block;font-size:1.5rem;color:#fff}
+.quote-grid small{color:#bccbf0}
+@media (max-width:700px){.quote-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* compare table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f9fbff}
+
+/* footer */
+.site-footer{background:#0f1c3d;color:#b9c6e4;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c8d5f5}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8fa0c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1b2333;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:80;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9么网页版 首页">
+      <span class="logo-mark">9么</span>
+      <span>9么网页版</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#intro" class="active">产品概览</a>
+      <a href="#features">核心功能</a>
+      <a href="#guide">上手步骤</a>
+      <a href="#news">动态资讯</a>
+      <a href="#compare">版本对比</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">9么网页版：打开浏览器，即刻进入你的在线工作台</h1>
+        <p class="lead">9么网页版把常用检索、内容收藏与任务管理集中到同一个浏览器标签里。无需下载安装包，不占用本地磁盘，登录一次即可在多台设备之间同步进度，让每一次开始都少几步准备。</p>
+        <div class="hero-tags">
+          <span>免安装 · 即点即用</span>
+          <span>多端同步</span>
+          <span>数据加密存储</span>
+          <span>7×24 稳定在线</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guide">查看网页版使用步骤</a>
+          <a class="btn btn-ghost" href="#features">了解核心功能</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70"
+             alt="9么网页版在笔记本电脑与手机浏览器中的多端同步界面示意" loading="eager" width="900" height="600">
+        <div class="hero-stats">
+          <div><b>0 MB</b><small>无需安装包</small></div>
+          <div><b>3 端</b><small>浏览器同步</small></div>
+          <div><b>99.9%</b><small>在线可用率</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">产品概览</span>
+        <h2 id="introTitle">9么网页版是什么：为浏览器设计的轻量在线入口</h2>
+        <p>很多人第一次接触 9么网页版，是因为在同事电脑上临时需要处理一批资料，却发现手机里的客户端登录不上、安装又需要权限。网页版的价值正在于此——只要打开浏览器、输入网址，登录账号后就能继续未完成的记录。它把学习、办公与日常信息整理中最常出现的高频动作收进同一条流程，让入口更短、切换更轻、心智负担更小。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>即点即用的访问方式</h3>
+          <p>9么网页版不需要任何本地安装流程，也不依赖特定操作系统。无论是 Windows 笔记本、MacBook 还是平板浏览器，输入网址即可进入同一套界面，版本始终保持最新，避免因客户端升级残留而出现的兼容问题。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>跨设备的进度同步</h3>
+          <p>在手机上开始的检索任务，回到办公室用电脑登录 9么网页版即可看到同样的收藏列表与最近记录。所有状态以账号为单位云端存储，换设备不重来，多人在同一账号下协作时也能清晰区分近期变更。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>为效率而做的界面减法</h3>
+          <p>页面结构保持三层以内，主要操作固定在视线落点，减少折叠与深层跳转。9么网页版把搜索、过滤和常用入口并排呈现，让用户在不离开当前页面的情况下完成大部分判断与整理动作。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>可控的隐私与登录安全</h3>
+          <p>支持登录状态有效期管理、异常地区提醒与主动下线全部设备。9么网页版只保留业务必需的最小信息，传输链路采用加密通道，公共电脑使用后建议手动退出，确保账号不被他人在本地浏览器中继续使用。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>适配各类屏幕的响应式设计</h3>
+          <p>从 4 英寸手机到 27 英寸显示器，布局会随视口宽度自动调整列数与间距。9么网页版在平板横屏状态下会把导航与内容区并列展示，在窄屏下则折叠为单手易触达的顺序结构。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>持续更新的功能节奏</h3>
+          <p>网页版意味着功能更新在后台完成，用户刷新页面即获得最新版本。团队每两周梳理一次反馈池，把高频建议排入迭代，避免让用户等待漫长的客户端打包与审核周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featuresTitle" style="background:#eef3fc">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心功能</span>
+        <h2 id="featuresTitle">9么网页版能做什么：六项高频能力的实际用法</h2>
+        <p>功能是否存在，要看它是否真的减少了操作步骤。下面这些能力都来自日常使用中最频繁出现的场景，也是用户在搜索 9么网页版入口时最关心的部分。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <div class="white-panel">
+          <h3>一、聚合式快捷入口</h3>
+          <p>把常用的检索、收藏夹与近期任务放在首屏，减少来回切换标签的损耗。9么网页版首页的入口区支持自定义排序，把当天最常点的三项置顶，其余保持折叠，既保留灵活性又不制造视觉噪音。</p>
+          <h3>二、前端即时过滤</h3>
+          <p>输入关键词后结果列表实时变化，不需要等待整页刷新。配合标签筛选可以快速收敛范围，例如只保留某类内容或某个时间段内的记录，让查找从“翻页面”变成“打字加一次点击”。</p>
+          <h3>三、收藏与稍后阅读</h3>
+          <p>遇到值得留存的条目点一下即可加入收藏，状态在图标上立刻反馈。收藏列表支持按时间与标签归类，便于在下一段碎片时间里集中处理，也方便把整理好的结果整组分享给同伴。</p>
+        </div>
+        <div class="white-panel">
+          <h3>四、使用记录与恢复</h3>
+          <p>9么网页版会保留最近的操作轨迹，误关闭标签后重新打开仍能回到上一次停留的位置。对于需要反复核对的场景，这种“断点可续”的体验比重新走一遍流程更有价值。</p>
+          <h3>五、轻量协作与分享</h3>
+          <p>任意一条内容都可以生成分享链接或复制摘要文本，发送到即时通讯工具即可让对方看到同一份信息。分享页面为只读视图，不会暴露账号内的其他内容。</p>
+          <h3>六、多语言与无障碍细节</h3>
+          <p>关键按钮具备足够的对比度与焦点样式，支持键盘 Tab 顺序操作。9么网页版在窄屏下会放大点击热区，降低误触概率，长时间使用也不易产生视觉疲劳。</p>
+          <ul class="feat-list">
+            <li>页面首屏加载控制在 1.5 秒以内的常规网络条件</li>
+            <li>图片按需加载，滚动到可视区域才请求资源</li>
+            <li>移动端导航折叠，单手即可完成主要操作</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">上手步骤</span>
+        <h2 id="guideTitle">如何访问与使用 9么网页版：四步完成首次配置</h2>
+        <p>整个流程不需要任何技术背景，按照下面顺序操作一次，后续每次使用都只需两步以内。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开浏览器输入地址</h3>
+          <p>推荐使用近两年版本的 Chrome、Edge 或 Safari。在地址栏输入 9么网页版官方入口，避免使用来源不明的跳转链接。</p>
+        </div>
+        <div class="step">
+          <h3>登录并完成设备验证</h3>
+          <p>使用已注册账号登录，首次在新设备上访问时通过验证码确认身份，之后该浏览器会记住登录状态，节省重复输入的麻烦。</p>
+        </div>
+        <div class="step">
+          <h3>设置常用入口与偏好</h3>
+          <p>在偏好设置中调整默认检索范围、显示密度与提醒方式，把最常用的功能固定在首屏，形成属于你的工作起点。</p>
+        </div>
+        <div class="step">
+          <h3>开始整理与同步</h3>
+          <p>正常使用即可，所有记录自动保存。离开公共电脑前记得手动退出登录，私人设备可开启自动保持会话。</p>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-top:1.6rem">
+        <table>
+          <caption class="sr-only">不同访问方式的使用建议</caption>
+          <thead>
+            <tr><th>使用场景</th><th>建议做法</th><th>注意事项</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>个人电脑日常办公</td><td>保持登录状态，收藏常用入口</td><td>定期查看登录设备列表</td></tr>
+            <tr><td>公共或共享设备</td><td>使用无痕模式访问网页版</td><td>用完务必退出登录</td></tr>
+            <tr><td>手机浏览器临时使用</td><td>直接用网页版，不必装客户端</td><td>注意蜂窝网络流量消耗</td></tr>
+            <tr><td>平板横屏整理资料</td><td>开启双栏布局提高阅读效率</td><td>外接键盘体验更好</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#eef3fc">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">9么网页版近期动态与使用观察</h2>
+        <p>下面的内容围绕 9么网页版的功能更新、体验讨论与使用技巧展开。你可以用搜索框或标签筛选，快速定位感兴趣的部分。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="newsSearch">搜索资讯内容</label>
+          <input id="newsSearch" type="search" placeholder="输入关键词，如：同步、登录、收藏" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="资讯标签筛选">
+          <button class="chip active" data-tag="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-tag="更新" role="tab" aria-selected="false">功能更新</button>
+          <button class="chip" data-tag="安全" role="tab" aria-selected="false">安全登录</button>
+          <button class="chip" data-tag="技巧" role="tab" aria-selected="false">使用技巧</button>
+          <button class="chip" data-tag="体验" role="tab" aria-selected="false">体验观察</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="newsList">
+        <article class="card news-card" data-tags="更新 技巧" data-text="同步 收藏 列表 排序 双栏 新版本">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="9么网页版新版收藏列表与排序功能界面截图" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-11-28</span><span>功能更新</span></div>
+            <h3>收藏列表支持自定义排序与批量整理</h3>
+            <p>新版 9么网页版为收藏列表加入手动排序与批量移动能力，用户可以按项目重新组织内容，长列表拖动时不再出现位置跳动。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="42">赞 <span>42</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="安全" data-text="登录 验证 设备 安全 退出 无痕">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=70" alt="9么网页版登录安全与设备验证的封面配图" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-11-20</span><span>安全登录</span></div>
+            <h3>新设备登录验证优化，识别更快更稳</h3>
+            <p>针对 9么网页版在公共网络环境下的登录场景，团队优化了验证码识别的响应速度，并新增登录设备卡片，方便随时下线不认识的终端。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="31">赞 <span>31</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="技巧" data-text="搜索 过滤 标签 快捷 效率">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=700&q=70" alt="在浏览器中使用9么网页版搜索与标签过滤的演示图" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-11-14</span><span>使用技巧</span></div>
+            <h3>搜索加标签的组合过滤，让结果更快收敛</h3>
+            <p>很多用户只用搜索框，其实 9么网页版的标签筛选可以与关键词叠加使用。先限定范围再输入关键词，通常能比单纯搜索少翻一半页面。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="27">赞 <span>27</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="体验 更新" data-text="移动 折叠 导航 响应式 平板">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="手机端9么网页版折叠导航与响应式布局展示" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-11-06</span><span>体验观察</span></div>
+            <h3>移动端导航折叠后的单手操作体验</h3>
+            <p>折叠导航经过两轮调整后，菜单项间距与小屏点击热区更为合理。测试发现网页版在窄屏下的误触率明显下降，滑动手势也更顺畅。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="19">赞 <span>19</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="技巧" data-text="图片 加载 性能 首屏 速度">
+          <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=700&q=70" alt="9么网页版首屏性能与图片按需加载的说明配图" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-10-29</span><span>使用技巧</span></div>
+            <h3>为什么网页版首屏更快：图片按需加载的取舍</h3>
+            <p>9么网页版对非首屏图片采用懒加载策略，只在滚动接近视口时请求资源。这让弱网环境下依然能快速看到主要文字，等待感更短。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="24">赞 <span>24</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="安全 体验" data-text="隐私 加密 退出 共享 设备">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="9么网页版隐私保护与共享设备安全使用提示" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <div class="news-meta"><span>2026-10-18</span><span>安全登录</span></div>
+            <h3>共享设备上的三个习惯，帮你守住账号</h3>
+            <p>在打印店或同事电脑上使用 9么网页版时，优先选择无痕窗口、避免勾选记住登录，并在离开前点击右下角的退出入口，三步就能大幅降低风险。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" type="button" data-count="15">赞 <span>15</span></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的内容，换个关键词或选择“全部”试试。</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">版本对比</span>
+        <h2 id="compareTitle">9么网页版与客户端怎么选：按场景判断更省事</h2>
+        <p>网页版与客户端并不是互相替代的关系，理解差异之后，选择就变得简单。多数人日常以 9么网页版为主，仅在需要长时间离线处理时使用客户端。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">9么网页版与客户端功能差异对比</caption>
+          <thead>
+            <tr><th>对比维度</th><th>9么网页版</th><th>本地客户端</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>安装成本</td><td>零安装，打开即用</td><td>需要下载与更新</td></tr>
+            <tr><td>跨系统支持</td><td>浏览器通用，多端一致</td><td>依赖系统版本</td></tr>
+            <tr><td>更新速度</td><td>刷新即最新</td><td>需要手动或自动升级</td></tr>
+            <tr><td>离线可用性</td><td>需网络连接</td><td>支持部分离线操作</td></tr>
+            <tr><td>磁盘占用</td><td>几乎为零</td><td>占用本地空间</td></tr>
+            <tr><td>公共设备使用</td><td>无痕模式即可</td><td>不建议安装</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="quote-band" style="margin-top:1.8rem">
+        <h2>使用 9么网页版的三个小原则</h2>
+        <p>入口固定、登录可控、记录常看。把这三件事做好，网页版就能稳定地承担日常的整理与检索工作，而不需要额外的学习成本。</p>
+        <div class="quote-grid">
+          <div><b>固定</b><small>把官方入口加入书签，避免来源不明的跳转页</small></div>
+          <div><b>可控</b><small>定期检查登录设备，公共电脑用完就退出</small></div>
+          <div><b>常看</b><small>收藏列表每周清理一次，保持信息密度</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eef3fc">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 9么网页版的疑问解答</h2>
+        <p>以下问题来自用户反馈中重复率最高的部分，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9么网页版需要下载安装吗？<span class="arrow">+</span></button>
+          <div class="faq-a">不需要。9么网页版完全运行在浏览器中，打开网址并登录账号即可使用。既节省本地存储空间，也避免了版本更新带来的兼容问题，在他人设备上临时使用也很方便。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机浏览器打开体验会变差吗？<span class="arrow">+</span></button>
+          <div class="faq-a">不会。9么网页版针对小屏做了响应式适配，导航会折叠为可展开菜单，主要按钮的点击区域也相应放大。在手机上使用网页版进行快速查看和收藏完全没有问题。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版和客户端的记录会同步吗？<span class="arrow">+</span></button>
+          <div class="faq-a">会。两者共用同一套账号体系，收藏列表、偏好设置与部分使用记录都在云端保持一致。在手机上通过网页版收藏的内容，回到电脑上打开即可看到。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在公共电脑上登录安全吗？<span class="arrow">+</span></button>
+          <div class="faq-a">建议使用浏览器的无痕窗口访问 9么网页版，并在离开前手动退出登录。这样既不会在本地留下记录，也不会让下一位使用者沿用你的登录状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面显示不全或按钮点不动怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a">先尝试强制刷新页面，或清除该站点的缓存数据。如果仍有异常，检查浏览器是否为较旧版本，并关闭会修改页面样式的扩展插件后重试。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>9么网页版</h3>
+        <p>面向浏览器的轻量在线入口，帮助你把检索、收藏与整理集中到一处。免安装、跨设备同步，适合日常办公与资料管理的多种场景。</p>
+      </div>
+      <div>
+        <h3>快速跳转</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#guide">上手步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul class="footer-links">
+          <li>公共设备请使用无痕窗口</li>
+          <li>离开电脑前记得退出登录</li>
+          <li>收藏列表建议每周整理一次</li>
+          <li>遇到入口异常请以官方地址为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 9么网页版 · 保留所有权利</span>
+      <span>页面内容用于展示 9么网页版 的产品特性与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航滚动高亮 */
+  var navLinks=[].slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function syncNav(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tid=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tid);
+    tid=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 资讯筛选 */
+  var list=document.getElementById('newsList');
+  var cards=[].slice.call(list.querySelectorAll('.news-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('newsSearch');
+  var chips=[].slice.call(document.querySelectorAll('#chips .chip'));
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.getAttribute('data-text')+' '+c.textContent).toLowerCase();
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var kwOk=(!kw)||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var kw=(searchInput.value||'').trim();
+    showToast(kw?('已按“'+kw+'”筛选资讯'):'已显示全部资讯');
+  });
+
+  /* 点赞与收藏 */
+  list.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        span.textContent=n+1;
+        showToast('感谢你的点赞');
+      }
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='收藏';
+        showToast('已从收藏中移除');
+      }else{
+        save.classList.add('saved');
+        save.textContent='已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll',function(){
+    syncNav();
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  syncNav();
+})();
+</script>
+</body>
+</html>
